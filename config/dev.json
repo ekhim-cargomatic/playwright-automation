@@ -1,0 +1,30 @@
+{
+  "platform": "android",
+  "android": {
+    "deviceName": "emulator-5554",
+    "automationName": "UiAutomator2",
+    "app": "./demo.apk",
+    "appPackage": "com.saucelabs.mydemoapp.android",
+    "appActivity": ".view.activities.SplashActivity"
+  },
+  "ios": {
+    "deviceName": "iPhone 14",
+    "automationName": "XCUITest",
+    "app": "/Users/ekhim/Documents/Automation/playwrite-automation/My Demo App.app",
+    "bundleId": "com.saucelabs.mydemo.app.ios",
+    "xcodeOrgId": "QA AUTOMATION",
+    "xcodeSigningId": "iPhone Developer"
+  },
+  "expo": {
+    "owner": "@jmucsi",
+    "app_slug": "myapp2",
+    "token": "R2eshnx9MmW7nVlwQ5a22frDpS-L8WwZBpmkYFVZ",
+    "build_id": "3f6e2041-9f9a-4211-8279-1dd8d7eb90f6"
+  },
+  "credentials": {
+    "admin": {
+      "username": "admin",
+      "password": "admin123"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+📋 Starting emulator launch script...
+📱 No device found. Launching emulator: pixel_test_avd...
+⏳ Waiting for emulator to fully boot...
+  ⏱️ Boot check 1/24... (4%) boot_completed = 
+  ⏱️ Boot check 2/24... (8%) boot_completed = 
+  ⏱️ Boot check 3/24... (12%) boot_completed = 
+  ⏱️ Boot check 4/24... (16%) boot_completed = 1
+✅ Emulator pixel_test_avd booted successfully.
+📱 Using emulator device ID: emulator-5554
+📝 Device ID saved to emulator_device_id.txt
+✅ Emulator launch complete.
