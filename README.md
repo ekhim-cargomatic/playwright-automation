@@ -107,6 +107,20 @@ behave features/login.feature:10
 
 ---
 
+## UI Inspection for Locators
+
+You can launch the Appium Inspector to inspect elements and find locators.
+
+Start Appium server first, then run:
+
+```bash
+python -m helpers.launch_inspector
+```
+
+Then open [Appium Inspector](https://github.com/appium/appium-inspector) and connect to `http://localhost:4723`.
+
+---
+
 ## Reports
 
 Install HTML formatter:

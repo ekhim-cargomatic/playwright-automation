@@ -22,6 +22,14 @@ else
   echo "✅ Appium is already installed. Version: $(appium -v)"
 fi
 
+# Install Appium Inspector (via Homebrew Cask)
+if [ ! -d "/Applications/Appium Inspector.app" ] && [ ! -d "$HOME/Applications/Appium Inspector.app" ]; then
+  echo "🔍 Appium Inspector not found. Installing via Homebrew Cask..."
+  brew install --cask appium-inspector
+else
+  echo "✅ Appium Inspector is already installed."
+fi
+
 # Check and install uiautomator2 driver
 echo "🔍 Checking if 'uiautomator2' driver is installed..."
 if appium driver list --installed --json | grep -q '"uiautomator2"'; then
@@ -50,6 +58,16 @@ else
   echo "✅ Appium started. Logs written to appium.log"
 fi
 
+# Launch Appium Inspector
+if [ -d "/Applications/Appium Inspector.app" ]; then
+  echo "📦 Launching Appium Inspector..."
+  open -a "Appium Inspector"
+elif [ -d "$HOME/Applications/Appium Inspector.app" ]; then
+  echo "📦 Launching Appium Inspector from user directory..."
+  open "$HOME/Applications/Appium Inspector.app"
+else
+  echo "⚠️ Could not find Appium Inspector to launch."
+fi
 
 # Run behave tests if specified
 if [ "$1" == "run" ]; then
