@@ -1,10 +1,10 @@
-# 📱 Appium Behave Test Framework
+# ⭐️️ Appium Behave Test Framework
 
 This framework supports testing both native and hybrid mobile applications using Appium with Python and Behave (BDD-style testing).
 
 ---
 
-## 📦 Requirements
+## Requirements
 
 Install Python dependencies:
 
@@ -20,7 +20,7 @@ npm install -g appium
 
 ---
 
-## ⚙️ Configuration
+##  Configuration
 
 Set up your test environment in `config/config.dev.json`:
 
@@ -42,7 +42,7 @@ export ENV=dev
 
 ---
 
-## ✅ Start Appium & Run Tests Automatically
+## Start Appium & Run Tests Automatically
 
 You can use the included helper script to install Appium (if needed), start the server, and run tests.
 
@@ -75,7 +75,7 @@ if [ "$1" == "run" ]; then
 fi
 ```
 
-### 💡 Usage
+### Usage
 
 ```bash
 chmod +x start_appium.sh
@@ -85,7 +85,7 @@ chmod +x start_appium.sh
 
 ---
 
-## 🧪 Running Tests
+## Running Tests
 
 Run all tests:
 
@@ -107,7 +107,7 @@ behave features/login.feature:10
 
 ---
 
-## 🧾 Reports
+## Reports
 
 Install HTML formatter:
 
